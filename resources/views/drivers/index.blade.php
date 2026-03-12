@@ -7,7 +7,7 @@ Drivers
 </h1>
 
 <a href="/drivers/create"
-class="bg-[#3D6A43] text-black px-4 py-2 rounded">
+class="bg-[#3D6A43] text-white px-4 py-2 rounded">
 Tambah Driver
 </a>
 

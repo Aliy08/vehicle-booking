@@ -30,7 +30,7 @@ class="border p-2 w-full mb-3">
 
 </select>
 
-<button class="bg-[#3D6A43] text-black px-4 py-2 rounded">
+<button class="bg-[#3D6A43] text-white px-4 py-2 rounded">
 Simpan
 </button>
 

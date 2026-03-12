@@ -2,14 +2,19 @@
 <div class="p-6">
 <h1 class="text-2xl font-bold mb-4 text-[#3D6A43]">Reservations</h1>
 
-<a href="{{ route('reservations.create') }}" class="bg-[#3D6A43] text-black px-4 py-2 rounded">
-    Tambah Reservation
+<div class="flex justify-between mb-4">
+
+<a href="{{ route('reservations.create') }}"
+class="bg-primary text-white px-4 py-2 rounded">
+Tambah Reservation
 </a>
 
-<a href="{{ route('reservations.export') }}" class="bg-green-600 text-black px-4 py-2 rounded">
-   Export Excel
+<a href="{{ route('reservations.export') }}"
+class="bg-green-600 text-white px-4 py-2 rounded">
+Export Excel
 </a>
 
+</div>
 <table class="w-full mt-6 border">
     <thead class="bg-gray-200">
         <tr>
