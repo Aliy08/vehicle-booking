@@ -58,7 +58,7 @@ database/vehicle_booking.sql
 1. Clone repository
 
 ```
-git clone https://github.com/aliy08/vehicle-booking.git
+git clone https://github.com/Aliy08/vehicle-booking.git
 ```
 
 2. Masuk ke folder project
